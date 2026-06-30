@@ -1,0 +1,273 @@
+:root{
+    --c1:steelblue;
+    --p: 1rem;
+}
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+}
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a{
+    color: white;
+    display: block;
+    padding: .5rem;
+    border: 1px solid white;
+    text-decoration: none;
+}
+
+.menu-1 li{
+    flex-basis: 30%;
+    flex-grow: 1;
+}
+
+nav a:hover{
+    background-color: var(--c1);
+}
+
+h1{
+    color: var(--c1);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.5rem;
+    margin: 0;
+    flex-basis: 100%;
+}
+
+header{
+    padding: var(--p);
+    text-align: center;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+h1::before,h1::after{
+    content: "";
+    border-bottom: 1px solid var(--c1);
+    flex-grow: 1;
+}
+
+.decorative-element{
+    margin: auto;
+    font-size: 2.5rem;
+    border: 1px solid white;
+    border-radius: 50%;
+    aspect-ratio: 1;
+    width: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(black 48%, white 48%,white 50%,black 50%);
+}
+
+nav{
+    display: contents;
+}
+
+.menu-1,.menu-2,.menu-3,.menu-4{
+    flex-basis: 100%;
+    display: flex;
+    justify-content: center;
+    flex-flow: row wrap;
+}
+
+@media screen and (min-width:600px) {
+.menu-3,.menu-4{
+    flex-basis: unset;
+
+}
+
+h1{
+    display: block;
+}
+}
+
+@media screen and (min-width:1100px) {
+.menu-1,.menu-2{
+    flex-basis: unset;
+}
+
+h1{
+    flex-basis: unset;
+}
+
+.menu-1 li{
+    flex-grow: unset;
+    flex-basis: unset;
+}
+
+.menu-1{
+    margin-left: auto;
+}
+
+.decorative-element{
+    margin: unset;
+}
+
+footer form{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+footer p,.form-children-wrapper{
+    flex: 1 0 40%;
+}
+}
+
+@media screen and (min-width:1480px) {
+body{
+    flex-flow: row nowrap;
+
+}
+
+header,footer{
+    flex: 0 0 250px;
+}
+
+footer form{
+    flex-flow: column nowrap;
+}
+
+.footer-heading{
+    padding: 2rem 2%;
+}
+
+footer{
+    display: flex;
+    align-items: center;
+}
+
+header nav{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+}
+
+.menu-1 li{
+    flex-grow: 1;
+}
+
+header{
+    flex-flow: column nowrap;
+}
+}
+
+main{
+    padding: var(--p);
+    display: flex;
+    flex-flow: row wrap;
+    gap: 2rem;
+}
+
+article{
+    flex-basis: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+
+    @media screen and (min-width:660px) {
+    flex-basis: 40%;
+    flex-grow: 1;
+    }
+
+    @media screen and (min-width:1000px) {
+    flex-basis: 30%;
+    flex-grow: 1;
+    }
+
+    @media screen and (min-width:1300px) {
+    flex-basis: 21%;
+    flex-grow: 1;
+    }
+    
+}
+
+.article-title{
+    font-size: 1rem;
+    color: var(--c1);
+}
+
+.article-meta{
+    font-size: .75em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-left: auto;
+
+}
+
+.article-text{
+    line-height: 1.4;
+    flex-grow: 1;
+}
+
+
+.form-heading{
+    font-size: 2.4rem;
+    min-height: 12rem;
+    text-align: center;
+    text-shadow: 1px 1px 2px black;
+    color: white;
+    background-image: url("https://picsum.photos/1000/500?random=2389");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-children-wrapper{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+}
+
+.label-input-wrapper{
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 1rem;
+}
+
+label{
+    width: 140px;
+}
+
+input{
+    flex-grow: 1;
+}
+
+textarea{
+    flex-grow: 1;
+    min-height: 5rem;
+}
+
+footer{
+    padding: var(--p);
+}
+
+img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.visually-hidden {
+clip: rect(0 0 0 0);
+clip-path: inset(50%);
+height: 1px;
+overflow: hidden;
+position: absolute;
+white-space: nowrap;
+width: 1px;
+}
